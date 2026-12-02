@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brotz</title>
+<meta name="description" content="Brotz: a feira do mês no supermercado, com total em tempo real e histórico de preços.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#F1ECDF; --surface:#FBF8F1; --text:#1F2A23; --muted:#5C6359; --border:#D9D0BC; --accent:#28704A; --leaf:#2F7D4F; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg:#131915; --surface:#1C241F; --text:#ECE7DA; --muted:#A3AB9F; --border:#2C3630; --accent:#5FB37E; --leaf:#5FB37E; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:'Nunito',system-ui,sans-serif; font-size:17px; line-height:1.6; }
+main { max-width:720px; margin:0 auto; padding:64px 16px; }
+.marca { display:flex; align-items:center; gap:12px; margin:0 0 4px; }
+.marca svg { width:48px; height:48px; flex:none; }
+h1 { font-size:40px; font-weight:800; letter-spacing:-0.5px; margin:0; }
+.lead { color:var(--muted); font-size:19px; font-weight:600; margin:0 0 32px; }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:20px; margin-bottom:16px; }
+.card h2 { font-size:18px; font-weight:800; margin:0 0 4px; }
+.card p { margin:0; }
+.card ul { margin:8px 0 0; padding-left:22px; }
+a { color:var(--accent); font-weight:700; }
+</style>
+</head>
+<body>
+<main>
+<div class="marca">
+<svg viewBox="20 18 63 66" aria-hidden="true">
+  <path d="M50 82 C50 70 50 60 50 50" stroke="var(--leaf)" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M50 56 C36 56 24 47 22 31 C38 31 49 40 50 56 Z" fill="var(--leaf)"/>
+  <path d="M50 50 C52 33 64 22 80 21 C81 38 68 50 50 50 Z" fill="var(--leaf)"/>
+</svg>
+<h1>Brotz</h1>
+</div>
+<p class="lead">A feira do mês, sem complicação.</p>
+
+<div class="card">
+<h2>O que é</h2>
+<p>Monte sua lista base uma vez e, no mercado, marque cada item com quantidade e preço. O total aparece em tempo
+real e cada feira fica guardada no histórico, com o último preço pago de cada produto.</p>
+</div>
+
+<div class="card">
+<h2>Suporte</h2>
+<p>Dúvidas, problemas ou sugestões: <a href="mailto:ganbotech@gmail.com">ganbotech@gmail.com</a></p>
+</div>
+
+<div class="card">
+<h2>Privacidade</h2>
+<p>Suas listas e feiras são só suas. <a href="privacidade/">Leia a Política de Privacidade</a>.</p>
+</div>
+
+<div class="card">
+<h2>Excluir sua conta</h2>
+<p>No app, abra <em>Perfil → Excluir conta → Excluir definitivamente</em>. A conta, a lista base, as feiras e o
+histórico de preços são apagados na hora.</p>
+</div>
+</main>
+</body>
+</html>
